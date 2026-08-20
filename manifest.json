@@ -1,0 +1,534 @@
+{
+  "generatedAt": 1787253078938,
+  "modCount": 88,
+  "mods": [
+    {
+      "fileName": "aces_spell_utils-1.2.7.1-1.21.1.jar",
+      "sha1": "8b27eefc00b7ec1f321b4707ac532c53df4fadc4",
+      "size": 244529,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/aces_spell_utils-1.2.7.1-1.21.1.jar"
+    },
+    {
+      "fileName": "alexscaves-2.0.10.jar",
+      "sha1": "366ddaac40f14cd0102f026b4d999753fc1db2a4",
+      "size": 74900204,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/alexscaves-2.0.10.jar"
+    },
+    {
+      "fileName": "ApothicAttributes-1.21.1-2.10.1.jar",
+      "sha1": "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f",
+      "size": 323264,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/ApothicAttributes-1.21.1-2.10.1.jar"
+    },
+    {
+      "fileName": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+      "size": 75804,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/appleskin-neoforge-mc1.21-3.0.9.jar"
+    },
+    {
+      "fileName": "architectury-13.0.11-neoforge.jar",
+      "sha1": "008656a0702801174b8ec245ed7aad1921d6e9f1",
+      "size": 584734,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/architectury-13.0.11-neoforge.jar"
+    },
+    {
+      "fileName": "azurelib-neo-1.21.1-3.1.11.jar",
+      "sha1": "9a168688466b3f924c09a20a2d99febe4588ffa5",
+      "size": 877948,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/azurelib-neo-1.21.1-3.1.11.jar"
+    },
+    {
+      "fileName": "backpacked-neoforge-1.21.1-3.0.5.jar",
+      "sha1": "5c610383fc803d62825a2111e16ea01680bf25d9",
+      "size": 1282359,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/backpacked-neoforge-1.21.1-3.0.5.jar"
+    },
+    {
+      "fileName": "baguettelib-1.21.1-NeoForge-2.0.3.jar",
+      "sha1": "e01709c880b0602b7a306201a25866e76c44f5c0",
+      "size": 74380,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/baguettelib-1.21.1-NeoForge-2.0.3.jar"
+    },
+    {
+      "fileName": "bettervillage-neoforge-1.21.1-3.3.1.jar",
+      "sha1": "fbe35b530079ddbd60a7c2afac3e259768cbd400",
+      "size": 2429558,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/bettervillage-neoforge-1.21.1-3.3.1.jar"
+    },
+    {
+      "fileName": "bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
+      "size": 328813,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
+    },
+    {
+      "fileName": "caelus-neoforge-7.0.1+1.21.1.jar",
+      "sha1": "e4c2e1af4e3082d68f7df75f7c8ce30116d71515",
+      "size": 50235,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/caelus-neoforge-7.0.1+1.21.1.jar"
+    },
+    {
+      "fileName": "Camerapture-1.10.12+mc1.21.1-neoforge.jar",
+      "sha1": "3db10aed46406980cab2fccc14fc48f915c30b92",
+      "size": 1977667,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/Camerapture-1.10.12+mc1.21.1-neoforge.jar"
+    },
+    {
+      "fileName": "cataclysm_spellbooks-1.1.11-1.21.jar",
+      "sha1": "0ebfb1fec53e8188ca1591792590f95a283f79b4",
+      "size": 725204,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/cataclysm_spellbooks-1.1.11-1.21.jar"
+    },
+    {
+      "fileName": "citadel-1.21.1-2.7.6.jar",
+      "sha1": "e0392370117ec16a721f8d65728944398de77607",
+      "size": 3028943,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/citadel-1.21.1-2.7.6.jar"
+    },
+    {
+      "fileName": "citadel-2.7.1-1.21.1.jar",
+      "sha1": "9d7873f74b418f4f83adf2ae41af75d2e8217cd6",
+      "size": 3033076,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/citadel-2.7.1-1.21.1.jar"
+    },
+    {
+      "fileName": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "sha1": "fa2576297c7bd12b28aa7070e8141792bd66da4c",
+      "size": 18382,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+    },
+    {
+      "fileName": "coroutil-neoforge-1.21.0-1.3.9.jar",
+      "sha1": "0f5a6309ce8394721b97740e6f3e45665f13b8de",
+      "size": 65716,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/coroutil-neoforge-1.21.0-1.3.9.jar"
+    },
+    {
+      "fileName": "create-1.21.1-6.0.10.jar",
+      "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+      "size": 19123767,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/create-1.21.1-6.0.10.jar"
+    },
+    {
+      "fileName": "create-aeronautics-bundled-1.21.1-1.3.0.jar",
+      "sha1": "a2b08963ebc9f331f52c626aebcd65013e100d69",
+      "size": 33120013,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/create-aeronautics-bundled-1.21.1-1.3.0.jar"
+    },
+    {
+      "fileName": "create-central-kitchen-2.6.0.jar",
+      "sha1": "f0dd0161de70f2177ba2e06c68ef0dbea08cdf2f",
+      "size": 488390,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/create-central-kitchen-2.6.0.jar"
+    },
+    {
+      "fileName": "create-enchantment-industry-2.4.2.jar",
+      "sha1": "4ad5c181c805a548e15892500b07c0c0f88f0734",
+      "size": 1283517,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/create-enchantment-industry-2.4.2.jar"
+    },
+    {
+      "fileName": "createbigcannons-5.11.7+mc.1.21.1.jar",
+      "sha1": "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d",
+      "size": 3771506,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/createbigcannons-5.11.7+mc.1.21.1.jar"
+    },
+    {
+      "fileName": "CreateDragonsPlus-1.11.4.jar",
+      "sha1": "4b76a8dec488cd6fd81d20106e4a05a72efdf54d",
+      "size": 1029344,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/CreateDragonsPlus-1.11.4.jar"
+    },
+    {
+      "fileName": "create_mechanical_spawner-1.21.1-1.3.2-6.0.10.jar",
+      "sha1": "d9a5a2ee44238e4a90f70057ba9ec8414594fe24",
+      "size": 1215649,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/create_mechanical_spawner-1.21.1-1.3.2-6.0.10.jar"
+    },
+    {
+      "fileName": "CreativeCore_NEOFORGE_v2.13.43_mc1.21.1.jar",
+      "sha1": "cf6864c94f36b24f5900b4ae0998b2bc44dc5c7b",
+      "size": 1222856,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/CreativeCore_NEOFORGE_v2.13.43_mc1.21.1.jar"
+    },
+    {
+      "fileName": "curios-neoforge-9.5.1+1.21.1.jar",
+      "sha1": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4",
+      "size": 410690,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/curios-neoforge-9.5.1+1.21.1.jar"
+    },
+    {
+      "fileName": "customizableelytra-neoforge-2.2.8+1.21.jar",
+      "sha1": "7007d73f76cab7f00962951460e15519c171c627",
+      "size": 263380,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/customizableelytra-neoforge-2.2.8+1.21.jar"
+    },
+    {
+      "fileName": "dummmmmmy-neoforge-1.21-2.1.0.jar",
+      "sha1": "05825b9457466f7f25f929663cbd768aaf5ac308",
+      "size": 214030,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/dummmmmmy-neoforge-1.21-2.1.0.jar"
+    },
+    {
+      "fileName": "dynamic_difficulty-neoforge-1.1.1+1.21.1.jar",
+      "sha1": "f7a9d53eba6659c08db96d075e8e1839623616b2",
+      "size": 347777,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/dynamic_difficulty-neoforge-1.1.1+1.21.1.jar"
+    },
+    {
+      "fileName": "elytraslot-neoforge-9.0.2+1.21.1.jar",
+      "sha1": "8ac6cf959fe66399aa7e86b6e6f933e07d155b7e",
+      "size": 65086,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/elytraslot-neoforge-9.0.2+1.21.1.jar"
+    },
+    {
+      "fileName": "emotecraft-borrow-their-emote-1.0.1+1.21.1+neoforge.jar",
+      "sha1": "e2cf8d40b01a06ec39e5d5a4674962a1045c5dae",
+      "size": 304401,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/emotecraft-borrow-their-emote-1.0.1+1.21.1+neoforge.jar"
+    },
+    {
+      "fileName": "emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "sha1": "1228c7597c4b6cbaec10a090f9b5b471ca9042d4",
+      "size": 861829,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+    },
+    {
+      "fileName": "enchdesc-neoforge-1.21.1-21.1.10.jar",
+      "sha1": "9a06a20881c5feb730aa249666cac2871ca99fda",
+      "size": 82629,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/enchdesc-neoforge-1.21.1-21.1.10.jar"
+    },
+    {
+      "fileName": "entityculling-neoforge-1.10.5-mc1.21.1.jar",
+      "sha1": "420d0006dbc0a20b1c2dd0b3c7c20ddb5cc51fcf",
+      "size": 1585287,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/entityculling-neoforge-1.10.5-mc1.21.1.jar"
+    },
+    {
+      "fileName": "FarmersDelight-1.21.1-1.3.2.jar",
+      "sha1": "bf7e7dede99e832de20e191b1f6c11f7a9b9a622",
+      "size": 3163042,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/FarmersDelight-1.21.1-1.3.2.jar"
+    },
+    {
+      "fileName": "ferritecore-7.0.3-neoforge.jar",
+      "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+      "size": 121559,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/ferritecore-7.0.3-neoforge.jar"
+    },
+    {
+      "fileName": "framework-neoforge-1.21.1-0.13.11.jar",
+      "sha1": "e46eb138fbb13a12f37154fb4ec407d64b326475",
+      "size": 387334,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/framework-neoforge-1.21.1-0.13.11.jar"
+    },
+    {
+      "fileName": "geckolib-neoforge-1.21.1-4.9.2.jar",
+      "sha1": "14c64013cadee7d28f3685f94350f9a4d2ec6d86",
+      "size": 630584,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/geckolib-neoforge-1.21.1-4.9.2.jar"
+    },
+    {
+      "fileName": "gravestone-neoforge-1.21.1-1.0.38.jar",
+      "sha1": "2b6d5ff95bb80d811eac78d0556ee384125bca9d",
+      "size": 321850,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/gravestone-neoforge-1.21.1-1.0.38.jar"
+    },
+    {
+      "fileName": "gravestonecurioscompat-1.21.1-NeoForge-3.0.1.jar",
+      "sha1": "6af464b8bc270c8d21fca7022051d42b6f736484",
+      "size": 14841,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/gravestonecurioscompat-1.21.1-NeoForge-3.0.1.jar"
+    },
+    {
+      "fileName": "healthbars-dd-compat-0.3.0+1.21.1.jar",
+      "sha1": "cc795d3927c772809a96c49278da8c357c4dc088",
+      "size": 7277,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/healthbars-dd-compat-0.3.0+1.21.1.jar"
+    },
+    {
+      "fileName": "HealthBars-v21.1.0-1.21.1-NeoForge.jar",
+      "sha1": "1b3b018b95764ee34ce9b44d1fe1b1551f4d30d9",
+      "size": 113200,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/HealthBars-v21.1.0-1.21.1-NeoForge.jar"
+    },
+    {
+      "fileName": "IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar",
+      "sha1": "48bea606f6e3f10e2100349de2c6c65c76c20786",
+      "size": 2361701,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.jar"
+    },
+    {
+      "fileName": "ImmediatelyFast-NeoForge-1.6.11+1.21.1.jar",
+      "sha1": "6594ea2759455f4e135b9479f807bacf4b4b0b43",
+      "size": 361795,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/ImmediatelyFast-NeoForge-1.6.11+1.21.1.jar"
+    },
+    {
+      "fileName": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "size": 2540723,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar"
+    },
+    {
+      "fileName": "ironssablecompat-1.0.4.jar",
+      "sha1": "8cfe21160b4ee0ddd70659620181bf0313f8470b",
+      "size": 65043,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/ironssablecompat-1.0.4.jar"
+    },
+    {
+      "fileName": "irons_lib-1.21.1-2.1.0.jar",
+      "sha1": "70fba64d12b6ff9553580e52101d989c89297797",
+      "size": 406284,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/irons_lib-1.21.1-2.1.0.jar"
+    },
+    {
+      "fileName": "irons_spellbooks-1.21.1-3.16.2.jar",
+      "sha1": "09907e3b4bfdabd7f1f44bfd25aa6432183f39bb",
+      "size": 13874139,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/irons_spellbooks-1.21.1-3.16.2.jar"
+    },
+    {
+      "fileName": "irons_spells_dynamic_skilltree_1.1.0.jar",
+      "sha1": "de961262e4328fea6861f6ba94323037df2d44ab",
+      "size": 254720,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/irons_spells_dynamic_skilltree_1.1.0.jar"
+    },
+    {
+      "fileName": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
+      "size": 726853,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/Jade-1.21.1-NeoForge-15.10.6.jar"
+    },
+    {
+      "fileName": "jei-1.21.1-neoforge-19.27.0.336.jar",
+      "sha1": "d02c849e4e321e7b056a48e0242ec641560c2ab8",
+      "size": 1529192,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/jei-1.21.1-neoforge-19.27.0.336.jar"
+    },
+    {
+      "fileName": "journeymap-neoforge-1.21.1-6.0.4.jar",
+      "sha1": "7fa2bec3f0671d4366e4337591393d460ebb381e",
+      "size": 4161818,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/journeymap-neoforge-1.21.1-6.0.4.jar"
+    },
+    {
+      "fileName": "kotlinforforge-5.12.0-all.jar",
+      "sha1": "a2032c921e93a0ccb0db5d742167e3139c2de01b",
+      "size": 7279276,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/kotlinforforge-5.12.0-all.jar"
+    },
+    {
+      "fileName": "krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar",
+      "sha1": "3b9253fcfaa11586ce528fbc0a26175991c9408f",
+      "size": 1015871,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar"
+    },
+    {
+      "fileName": "libraryferret-neoforge-1.21.1-4.0.0.jar",
+      "sha1": "95887e3ae531dc7e8a39e2c285c8a27cf06d698c",
+      "size": 139416,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/libraryferret-neoforge-1.21.1-4.0.0.jar"
+    },
+    {
+      "fileName": "lionfishapi-3.1.jar",
+      "sha1": "353ca00ed118eb67cf11085abbbd699884722326",
+      "size": 91596,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/lionfishapi-3.1.jar"
+    },
+    {
+      "fileName": "L_Ender\u0027s Cataclysm 1.21.1-3.32.jar",
+      "sha1": "f16c6bf69232ebdf85cc861450a8dd5def310e5b",
+      "size": 73362730,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/L_Ender\u0027s Cataclysm 1.21.1-3.32.jar"
+    },
+    {
+      "fileName": "mca-neoforge-7.7.33+1.21.1.jar",
+      "sha1": "8f5c30c27b8cdd7ab26d3e4601b9c6140fd11cca",
+      "size": 11921715,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/mca-neoforge-7.7.33+1.21.1.jar"
+    },
+    {
+      "fileName": "mechanicals-1.21.1-1.1.6.jar",
+      "sha1": "65818a9a904983c39acfd7b2da3fe784bd35e83b",
+      "size": 2022181,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/mechanicals-1.21.1-1.1.6.jar"
+    },
+    {
+      "fileName": "meed-1.21.1-8.0.5.jar",
+      "sha1": "a27595b6b7ff3262874ffa34f6083b634eab5c88",
+      "size": 102834,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/meed-1.21.1-8.0.5.jar"
+    },
+    {
+      "fileName": "modernfix-neoforge-5.27.20+mc1.21.1.jar",
+      "sha1": "bc1a70e72e7dba8a3ff41404765fdd03a7ac6575",
+      "size": 599474,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/modernfix-neoforge-5.27.20+mc1.21.1.jar"
+    },
+    {
+      "fileName": "moonlight-1.21.1-3.3.3-neoforge.jar",
+      "sha1": "3b149a020b5d8c398712adfa5fe7d8f10bc9c9c9",
+      "size": 2144662,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/moonlight-1.21.1-3.3.3-neoforge.jar"
+    },
+    {
+      "fileName": "morepropulsion-1.3.0.jar",
+      "sha1": "9df17da7fbaef986fa874b076111020a3831dee9",
+      "size": 783700,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/morepropulsion-1.3.0.jar"
+    },
+    {
+      "fileName": "MossyLib-1.5.0+1.21.1+neoforge.jar",
+      "sha1": "c3ed14d35a7d95fc3b215ad5a2a604de4ff7b45c",
+      "size": 179463,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/MossyLib-1.5.0+1.21.1+neoforge.jar"
+    },
+    {
+      "fileName": "onlyhammersandexcavators-1.21.1-1.0.2.jar",
+      "sha1": "dc24da1f35f5f10d565b1c99bc4135ca194f3f22",
+      "size": 104714,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/onlyhammersandexcavators-1.21.1-1.0.2.jar"
+    },
+    {
+      "fileName": "Placebo-1.21.1-9.9.2.jar",
+      "sha1": "d44335094cf2db64998cb3ee31e58d8c01e80b4a",
+      "size": 324058,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/Placebo-1.21.1-9.9.2.jar"
+    },
+    {
+      "fileName": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
+      "size": 203149,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/player-animation-lib-forge-2.0.4+1.21.1.jar"
+    },
+    {
+      "fileName": "PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar",
+      "sha1": "b1ee96cfefa36e1c05aaab8e92bfb3f9ae927d15",
+      "size": 5307768,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/PlayerRevive_NEOFORGE_v2.1.2_mc1.21.1.jar"
+    },
+    {
+      "fileName": "polymorph-neoforge-1.1.0+1.21.1.jar",
+      "sha1": "84f8c539fa326dc723ae62b7a6916d6b01982d07",
+      "size": 174972,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/polymorph-neoforge-1.1.0+1.21.1.jar"
+    },
+    {
+      "fileName": "prickle-neoforge-1.21.1-21.1.11.jar",
+      "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
+      "size": 84812,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/prickle-neoforge-1.21.1-21.1.11.jar"
+    },
+    {
+      "fileName": "pufferfish_unofficial_additions-1.21.1-2.2.8.jar",
+      "sha1": "b273ea691e027b33fb9a19fb966c5f072edfa5c0",
+      "size": 52976,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/pufferfish_unofficial_additions-1.21.1-2.2.8.jar"
+    },
+    {
+      "fileName": "puffish_attributes-0.8.3-1.21-neoforge.jar",
+      "sha1": "9e6a87f790fc9281ea2685f8d4f6435d0d7c6d1f",
+      "size": 235542,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/puffish_attributes-0.8.3-1.21-neoforge.jar"
+    },
+    {
+      "fileName": "puffish_skills-0.18.3-1.21-neoforge.jar",
+      "sha1": "f322b151ab16bcb9048fe29ed1010c457befd131",
+      "size": 622594,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/puffish_skills-0.18.3-1.21-neoforge.jar"
+    },
+    {
+      "fileName": "PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar",
+      "sha1": "66182c3affb9f99624d1d770ca168d2a63af83f6",
+      "size": 1425176,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar"
+    },
+    {
+      "fileName": "Quick Skin - NeoForge - 1.21.1-2.6.2.4.jar",
+      "sha1": "a5ba6d1ccaf5e15f2d33235ea0a180c5d899cb83",
+      "size": 4932632,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/Quick Skin - NeoForge - 1.21.1-2.6.2.4.jar"
+    },
+    {
+      "fileName": "refinedstorage-neoforge-2.0.9.jar",
+      "sha1": "bf05b983968e75b5466a270c68d1fdc7ba2a5e77",
+      "size": 4360871,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/refinedstorage-neoforge-2.0.9.jar"
+    },
+    {
+      "fileName": "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
+      "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765",
+      "size": 76369,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar"
+    },
+    {
+      "fileName": "sable-neoforge-1.21.1-2.0.3.jar",
+      "sha1": "f3ba9a497122ba29d9e94ebe6f9a3a3aaa5fa756",
+      "size": 12889000,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/sable-neoforge-1.21.1-2.0.3.jar"
+    },
+    {
+      "fileName": "ShoulderSurfing-NeoForge-1.21.1-4.22.12.jar",
+      "sha1": "fea605988303ad4bdb395769001aab1a0b9b1b2f",
+      "size": 271011,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/ShoulderSurfing-NeoForge-1.21.1-4.22.12.jar"
+    },
+    {
+      "fileName": "shoulder_surfing_irons_spells_integration-0.0.7-mc1.21.1-neoforge.jar",
+      "sha1": "193a8a52213abc9f1a2b63946da20fd5fc20c183",
+      "size": 944991,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/shoulder_surfing_irons_spells_integration-0.0.7-mc1.21.1-neoforge.jar"
+    },
+    {
+      "fileName": "skinlayers3d-neoforge-1.11.2-mc1.21.1.jar",
+      "sha1": "d688d428ba72a5bd57b44d8954793c59d8576838",
+      "size": 1979027,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/skinlayers3d-neoforge-1.11.2-mc1.21.1.jar"
+    },
+    {
+      "fileName": "sliceanddice-4.3.3-neoforge.jar",
+      "sha1": "dea6393354faf06632ca1f0185a51fb3c9b5816e",
+      "size": 1354014,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/sliceanddice-4.3.3-neoforge.jar"
+    },
+    {
+      "fileName": "sodium-neoforge-0.8.12+mc1.21.1.jar",
+      "sha1": "762251ab3d6825d5accfd89c3f02f1145376105e",
+      "size": 1291418,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/sodium-neoforge-0.8.12+mc1.21.1.jar"
+    },
+    {
+      "fileName": "tpa-neoforge-1.21-2.0.0.jar",
+      "sha1": "b2b225643ed4b75fe41825a2678342d46da7b182",
+      "size": 39993,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/tpa-neoforge-1.21-2.0.0.jar"
+    },
+    {
+      "fileName": "waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar",
+      "sha1": "855fad475a0a0be7a8ac20d70f2adc2d91ce0d0b",
+      "size": 256825,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/waterframes-NEOFORGE-mc1.21.1-v2.1.23.jar"
+    },
+    {
+      "fileName": "watermedia-2.1.37.jar",
+      "sha1": "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f",
+      "size": 37046674,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/watermedia-2.1.37.jar"
+    },
+    {
+      "fileName": "watermedia_youtube_plugin-2.1.2.jar",
+      "sha1": "1f4d208ed9292189dd99147a9dae7c1d4bc95ad5",
+      "size": 3830072,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/watermedia_youtube_plugin-2.1.2.jar"
+    },
+    {
+      "fileName": "watervision-NF-mc1.21.1-v0.1.0-alpha.jar",
+      "sha1": "3fc5620a518583b8a7ea293a6d79584861e75335",
+      "size": 78233,
+      "url": "https://raw.githubusercontent.com/Josethb-dev/mods-launcher/main/mods/watervision-NF-mc1.21.1-v0.1.0-alpha.jar"
+    }
+  ]
+}
